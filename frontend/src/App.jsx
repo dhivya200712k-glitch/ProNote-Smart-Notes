@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 
-const API = 'http://localhost:3000/api/notes'
+const API = 'https://pronote-smart-notes.onrender.com/api/notes'
 
 function App() {
   const [notes, setNotes] = useState([])
